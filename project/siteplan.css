@@ -69,7 +69,7 @@ img {
   display: block;
 }
 
-.container {
+.hub-wrap {
   width: min(92%, 1140px);
   margin-inline: auto;
 }
@@ -210,8 +210,8 @@ img {
   max-width: 560px;
 }
 
-/* Buttons & Filter Pills */
-.btn {
+/* Action Links & Filter Pills */
+.cta-link {
   display: inline-block;
   padding: 0.72rem 1.3rem;
   border-radius: var(--radius-sm);
@@ -222,29 +222,29 @@ img {
   font-size: 0.95rem;
 }
 
-.btn-primary {
+.cta-primary {
   background-color: var(--terracotta);
   color: var(--surface);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.cta-primary:hover,
+.cta-primary:focus-visible {
   background-color: #A94724;
   outline: none;
 }
 
-.btn-secondary {
+.cta-secondary {
   background-color: var(--parchment);
   color: var(--forest);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.cta-secondary:hover,
+.cta-secondary:focus-visible {
   background-color: var(--surface);
   outline: none;
 }
 
-.btn-block {
+.cta-block {
   width: 100%;
 }
 
@@ -255,7 +255,7 @@ img {
   margin-bottom: 2rem;
 }
 
-.filter-btn {
+.filter-pill {
   background-color: var(--surface);
   color: var(--ink);
   border: 1px solid var(--rule);
@@ -265,13 +265,13 @@ img {
   cursor: pointer;
 }
 
-.filter-btn.active {
+.filter-pill.active {
   background-color: var(--forest);
   color: var(--surface);
   border-color: var(--forest);
 }
 
-/* Cards & Grids */
+/* Pillar Cards & Grids */
 .page-header {
   margin-bottom: 2rem;
 }
@@ -281,14 +281,14 @@ img {
   color: var(--ink-muted);
 }
 
-.grid-3 {
+.three-col {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
   margin-top: 1.25rem;
 }
 
-.card {
+.pillar-card {
   background-color: var(--surface);
   border: 1px solid var(--rule);
   border-radius: var(--radius-lg);
@@ -298,31 +298,31 @@ img {
   flex-direction: column;
 }
 
-.card img {
+.pillar-card img {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
 }
 
-.card-body {
+.pillar-body {
   padding: 1.25rem;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
-.card-body h3 {
+.pillar-body h3 {
   margin-bottom: 0.4rem;
 }
 
-.card-meta {
+.pillar-meta {
   font-size: 0.875rem;
   color: var(--ink-muted);
   font-weight: 600;
   margin-bottom: 0.7rem;
 }
 
-.card-actions {
+.pillar-actions {
   margin-top: auto;
   padding-top: 1rem;
   display: flex;
@@ -473,7 +473,7 @@ textarea:focus {
     grid-template-columns: 1.15fr 0.85fr;
   }
 
-  .grid-3 {
+  .three-col {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -488,7 +488,7 @@ textarea:focus {
 }
 
 @media (min-width: 980px) {
-  .grid-3 {
+  .three-col {
     grid-template-columns: repeat(3, 1fr);
   }
 

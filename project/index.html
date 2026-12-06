@@ -3,87 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lagos Tech Innovators Hub connects developers, designers, and founders in Lagos through workshops, build labs, and mentorship.">
-  <meta name="author" content="Fay">
-  <title>Lagos Tech Innovators Hub | Home</title>
+  <meta name="description" content="Register for membership and workshops at Lagos Tech Innovators Hub.">
+  <meta name="author" content="Fayehun Feranmi"
+  <title>Lagos Tech Innovators Hub | Join Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="siteplan.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles/siteplan.css">
+  <script src="scripts/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="hub-wrap header-inner">
       <a href="index.html" class="brand">Lagos Tech <span>Innovators</span></a>
       <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="programs.html">Programs</a></li>
-          <li><a href="join.html">Join Hub</a></li>
+          <li><a href="join.html" class="active">Join Hub</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1>Building Lagos's Next Generation of Builders</h1>
-          <p>Practical engineering sprints, product design clinics, and peer code reviews for emerging tech talent in Lagos.</p>
-          <div class="hero-actions">
-            <a href="programs.html" class="btn btn-primary">Explore Programs</a>
-            <a href="join.html" class="btn btn-secondary">Apply for Membership</a>
+  <main class="hub-wrap section">
+    <div class="page-header">
+      <h1>Join the Community</h1>
+      <p>Submit your details to register for an upcoming session. Required fields are marked with <span class="req">*</span>.</p>
+    </div>
+
+    <div class="join-layout">
+      <form id="join-form" class="panel">
+        <div class="field">
+          <label for="member-name">Full Name <span class="req">*</span></label>
+          <input type="text" id="member-name" name="memberName" required autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="member-email">Email Address <span class="req">*</span></label>
+          <input type="email" id="member-email" name="memberEmail" required autocomplete="email">
+        </div>
+
+        <div class="field">
+          <label for="program-choice">Primary Program <span class="req">*</span></label>
+          <select id="program-choice" name="programChoice" required>
+            <option value="">Select a program</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="start-date">Preferred Start Date <span class="req">*</span></label>
+            <input type="date" id="start-date" name="startDate" required>
+          </div>
+
+          <div class="field">
+            <label for="years-exp">Years Coding <span class="req">*</span></label>
+            <input type="number" id="years-exp" name="yearsExp" min="0" max="25" value="1" required>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Software engineers collaborating around laptops at a team table" width="900" height="600">
+
+        <fieldset class="field">
+          <legend>Attendance Mode</legend>
+          <div class="radio-row">
+            <label class="inline-opt"><input type="radio" name="attendance" value="In-Person (Lagos)" checked> In-Person (Lagos)</label>
+            <label class="inline-opt"><input type="radio" name="attendance" value="Hybrid"> Hybrid</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="goals">Learning Goals (Optional)</label>
+          <textarea id="goals" name="goals" rows="3"></textarea>
         </div>
-      </div>
-    </section>
 
-    <section class="container section">
-      <h2>Core Pillars</h2>
-      <div class="grid-3">
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=75" alt="Laptop displaying source code on a wooden desk" loading="lazy" width="700" height="467">
-          <div class="card-body">
-            <h3>Hands-On Build Labs</h3>
-            <p>Weekly sessions focused on clean architecture, debugging discipline, and shipping real web applications.</p>
-          </div>
-        </article>
+        <button type="submit" class="cta-link cta-primary cta-block">Submit Registration</button>
+      </form>
 
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=75" alt="Mentor guiding team members during a workshop session" loading="lazy" width="700" height="467">
-          <div class="card-body">
-            <h3>Local Mentorship</h3>
-            <p>Direct feedback from experienced engineers and product leads who understand building in West Africa.</p>
-          </div>
-        </article>
-
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=700&q=75" alt="Builders presenting a project demo in a collaborative space" loading="lazy" width="700" height="467">
-          <div class="card-body">
-            <h3>Demo Days & Careers</h3>
-            <p>Structured portfolio showcases, technical mock interviews, and pathways into internships and teams.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="callout-band">
-      <div class="container">
-        <h2>Your Bookmarked Tracks</h2>
-        <p id="saved-summary">Browse programs to bookmark tracks for your upcoming learning schedule.</p>
-        <a href="programs.html" class="btn btn-primary">Open Program Catalog</a>
-      </div>
-    </section>
+      <aside class="panel" aria-live="polite">
+        <h2>Recent Registrations</h2>
+        <div id="registrations-list">
+          <p class="muted">No registrations saved yet.</p>
+        </div>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="hub-wrap footer-inner">
       <p>© <span id="year"></span> Lagos Tech Innovators Hub | WDD 131 Project</p>
       <p id="last-modified"></p>
     </div>

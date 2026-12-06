@@ -125,15 +125,15 @@ function renderPrograms(category = "all") {
       const btnCls = bookmarked ? `save-btn active` : `save-btn`;
 
       return `
-        <article class="card">
+        <article class="pillar-card">
           <img src="${prog.image}" alt="${prog.title}" loading="lazy" width="700" height="467">
-          <div class="card-body">
+          <div class="pillar-body">
             <h3>${prog.title}</h3>
-            <p class="card-meta">${prog.category} • ${prog.schedule} • ${prog.level}</p>
+            <p class="pillar-meta">${prog.category} • ${prog.schedule} • ${prog.level}</p>
             <p>${prog.summary}</p>
-            <div class="card-actions">
+            <div class="pillar-actions">
               <button type="button" class="${btnCls}" data-id="${prog.id}">${btnText}</button>
-              <a href="join.html?program=${prog.id}" class="btn btn-primary">Enroll</a>
+              <a href="join.html?program=${prog.id}" class="cta-link cta-primary">Enroll</a>
             </div>
           </div>
         </article>
@@ -155,7 +155,7 @@ function initProgramsPage() {
   let activeCategory = "all";
   renderPrograms(activeCategory);
 
-  const buttons = document.querySelectorAll(".filter-btn");
+  const buttons = document.querySelectorAll(".filter-pill");
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
       buttons.forEach((b) => b.classList.remove("active"));
